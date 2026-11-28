@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glide Explorer: the Finder replacement for your Mac, servers, phones and cloud</title>
+<meta name="description" content="Glide Explorer is a fast file explorer for macOS and a replacement for Finder: tabs, dual panes, a built-in terminal, and your SFTP servers, Android phones and cloud drives in one window.">
+<meta property="og:title" content="Glide Explorer">
+<meta property="og:description" content="A fast file explorer for macOS. Tabs, dual panes, a built-in terminal, and your servers, phones and cloud drives in one sidebar.">
+<meta property="og:image" content="https://dchau360.github.io/glide-explorer/assets/terminal-tabs.png">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon.png" alt="">Glide Explorer</a>
+    <div class="links">
+      <a href="#features" class="hide-sm">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq" class="hide-sm">FAQ</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="icon" src="assets/icon.png" alt="Glide Explorer app icon">
+    <h1>The file explorer<br>your Mac was missing</h1>
+    <p class="lead">A fast replacement for Finder that also opens your servers, Android phones and cloud drives, with tabs, dual panes and a terminal built in. All in one window.</p>
+    <div class="buttons">
+      <a class="btn primary js-download" href="#">Download for Mac</a>
+      <a class="btn" href="#pricing">Free · Pro trial included</a>
+    </div>
+    <p class="small">macOS 14 Sonoma or later · Apple Silicon and Intel · 30-day Pro trial, no account needed</p>
+    <img class="shot" src="assets/terminal-tabs.png" alt="Glide Explorer window with a sidebar of devices, cloud accounts and servers, a file list, and a terminal panel with two tabs" width="1600" height="1067">
+  </div>
+</header>
+
+<section id="features">
+  <div class="wrap">
+    <h2>Everything is a folder</h2>
+    <p class="sub">Browse, copy, rename and delete on your Mac, your servers, your phone and your cloud drives the same way, with the same shortcuts.</p>
+    <div class="grid">
+      <div class="card"><div class="emoji">🗂️</div><h3>Tabs and dual panes</h3><p>Tabs in each pane, restored on relaunch. Split side by side with ⌘\ and drag between them.</p></div>
+      <div class="card"><div class="emoji">🖥️</div><h3>A terminal where you are</h3><p>The bottom panel opens a shell in the folder you're looking at. On a server it's an SSH session.</p></div>
+      <div class="card"><div class="emoji">🌐</div><h3>SFTP servers</h3><p>Uses your ~/.ssh/config and keys. Browse, upload, download and edit remote files in place.</p></div>
+      <div class="card"><div class="emoji">📱</div><h3>Android phones</h3><p>Plug in over USB or connect wirelessly. Photos and files browse like any other folder.</p></div>
+      <div class="card"><div class="emoji">☁️</div><h3>Cloud drives</h3><p>Google Drive, Dropbox, OneDrive, S3 and 70+ more, through the free rclone tool.</p></div>
+      <div class="card"><div class="emoji">⌨️</div><h3>Fast from the keyboard</h3><p>Every action has a shortcut, and the command palette (⌘K) fuzzy-finds the rest.</p></div>
+      <div class="card"><div class="emoji">🔎</div><h3>Find anything</h3><p>Type to filter with globs, search subfolders, and jump anywhere from the address bar (⌘L).</p></div>
+      <div class="card"><div class="emoji">👀</div><h3>Quick Look and preview</h3><p>Space for Quick Look, a preview pane for the selection, and list or icon views with thumbnails.</p></div>
+      <div class="card"><div class="emoji">⚡</div><h3>Native and light</h3><p>Built in SwiftUI for macOS. No Electron, starts instantly, open from any app with ⌘E.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <h3>A terminal that follows you</h3>
+      <p>Press the terminal button for a shell in the current folder. Go to another folder and press it again: a new terminal opens there, in its own tab.</p>
+      <ul>
+        <li>"cd to pane" and "show in pane" keep the two in sync</li>
+        <li>Pop a terminal out into its own window</li>
+        <li><code>adb shell</code> on Android devices, SSH on servers</li>
+      </ul>
+    </div>
+    <div class="media">
+      <video src="assets/demo-terminal.mp4" poster="assets/terminal-tabs.png" autoplay muted loop playsinline width="1600" height="1067" aria-label="Opening a terminal in one folder, then a second terminal tab in another folder"></video>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div class="media"><img src="assets/sidebar.png" alt="Sidebar with favorites, disks, Android devices, cloud accounts and SFTP servers" width="826" height="1000" style="max-width:420px;margin:0 auto"></div>
+    <div>
+      <h3>One sidebar for everything</h3>
+      <p>Your Mac, your phones, your cloud accounts and your servers sit together in the sidebar. Drop files onto any of them to copy them there.</p>
+      <ul>
+        <li>Disks with free space at a glance, and the Trash</li>
+        <li>Android devices appear when you plug them in</li>
+        <li>Recent servers and network shares (SMB and more)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2>Free, with a Pro trial</h2>
+    <p class="sub">Glide Explorer is free as a file explorer. Every download starts with 30 days of Pro, with no account and no card needed.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <div class="price">$0</div>
+        <div class="note">Forever</div>
+        <ul>
+          <li>Tabs, dual panes, list and icon views</li>
+          <li>Command palette, filter and search</li>
+          <li>Quick Look, preview pane and Trash</li>
+          <li>Disks and network shares</li>
+          <li>One terminal tab</li>
+          <li>One SFTP server, one cloud account and one Android device</li>
+        </ul>
+        <a class="btn js-download" href="#">Download</a>
+      </div>
+      <div class="plan pro">
+        <h3>Pro</h3>
+        <div class="price js-price">One-time purchase</div>
+        <div class="note">Lifetime license key for up to 3 Macs. No subscription.</div>
+        <ul>
+          <li>Everything in Free</li>
+          <li>Unlimited terminal tabs and pop-out terminal windows</li>
+          <li>Unlimited SFTP servers</li>
+          <li>Unlimited cloud accounts</li>
+          <li>Unlimited Android devices</li>
+          <li>Supports an independent developer</li>
+        </ul>
+        <a class="btn primary js-buy" href="#">Buy Pro</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq">
+    <h2>Questions</h2>
+    <p class="sub">&nbsp;</p>
+    <details><summary>What happens after the 30-day trial?</summary><p>Glide Explorer keeps working as a free file explorer. Pro features beyond the free limits show an option to upgrade. Nothing is deleted and your settings stay.</p></details>
+    <details><summary>How do I activate Pro?</summary><p>After you buy, a license key arrives by email. Open Glide Explorer › License…, paste the key and click Activate.</p></details>
+    <details><summary>Can I use my license on more than one Mac?</summary><p>Yes, on up to 3 Macs. To move a license, use License… › Deactivate on This Mac on the old one.</p></details>
+    <details><summary>Does Glide Explorer collect my data?</summary><p>No. It has no analytics or tracking. It only contacts the license server to activate and occasionally check a Pro key. See the <a href="privacy.html">privacy policy</a>.</p></details>
+    <details><summary>Do I need anything else for servers, phones or cloud drives?</summary><p>Servers use the SSH built into macOS. Android needs adb and cloud drives need rclone; Glide Explorer can install either for you with Homebrew.</p></details>
+    <details><summary>Can I get a refund?</summary><p>Yes, within 14 days of purchase. See the <a href="terms.html#refunds">refund policy</a>.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Glide Explorer</span>
+    <div class="links">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="terms.html#refunds">Refunds</a>
+      <a href="terms.html#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Fill these in when they exist; until then the buttons say "Coming soon".
+  const DOWNLOAD_URL = "";   // e.g. https://github.com/dchau360/dchau360.github.io/releases/latest/download/GlideExplorer.dmg
+  const CHECKOUT_URL = "";   // Lemon Squeezy › Share › Checkout URL
+  const PRICE = "";          // e.g. "$24"
+
+  function wire(sel, url, label) {
+    document.querySelectorAll(sel).forEach(a => {
+      if (url) { a.href = url; } else { a.textContent = label; a.classList.add("disabled"); a.removeAttribute("href"); }
+    });
+  }
+  wire(".js-download", DOWNLOAD_URL, "Download coming soon");
+  wire(".js-buy", CHECKOUT_URL, "Coming soon");
+  if (PRICE) document.querySelectorAll(".js-price").forEach(e => e.textContent = PRICE);
+</script>
+</body>
+</html>
