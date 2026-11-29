@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Glide Explorer</title>
+    <item>
+      <title>Version 1.1</title>
+      <pubDate>Sun, 29 Nov 2026 06:25:34 +0000</pubDate>
+      <sparkle:version>1.1</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Thumbnails for photos, PDFs and videos on cloud drives, SFTP servers and Android phones.</li><li>Automatic updates: Glide Explorer › Check for Updates…</li></ul>]]></description>
+      <enclosure url="https://github.com/dchau360/dchau360.github.io/releases/download/glide-explorer-v1.1/GlideExplorer.dmg" sparkle:edSignature="CIX+2xXO6eRnagThdlfVf7ziexa8Fn739dNReBcSB7WxKXYM3/EOwBFVUPWmzrDk0GLdFp6NaGjBGeZIZ6HWCw==" length="8928254" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
