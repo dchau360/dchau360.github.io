@@ -3,6 +3,15 @@
   <channel>
     <title>Glide Explorer</title>
     <item>
+      <title>Version 1.2</title>
+      <pubDate>Sun, 29 Nov 2026 14:54:01 +0000</pubDate>
+      <sparkle:version>1.2</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Rename cloud accounts: right-click a cloud account › Rename…</li></ul>]]></description>
+      <enclosure url="https://github.com/dchau360/dchau360.github.io/releases/download/glide-explorer-v1.2/GlideExplorer.dmg" sparkle:edSignature="PCaZdouQYV8Ft0kLq1fQAsdsyKQkpRb7T+Bjz8HKZXMr21EZKbDMMQcKuh4DBePWTlq4EJDiyTdjGpV9fqiHDQ==" length="8916973" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.1</title>
       <pubDate>Sun, 29 Nov 2026 06:25:34 +0000</pubDate>
       <sparkle:version>1.1</sparkle:version>
