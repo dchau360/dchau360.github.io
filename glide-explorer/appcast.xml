@@ -3,6 +3,15 @@
   <channel>
     <title>Glide Explorer</title>
     <item>
+      <title>Version 1.5</title>
+      <pubDate>Mon, 30 Nov 2026 23:22:19 +0000</pubDate>
+      <sparkle:version>1.5</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Copy progress now shows in the status bar at the bottom of the pane: percentage, speed and time left. Click it to open the transfer list.</li><li>Encrypted folders are listed under the cloud account they are stored in.</li></ul>]]></description>
+      <enclosure url="https://github.com/dchau360/dchau360.github.io/releases/download/glide-explorer-v1.5/GlideExplorer.dmg" sparkle:edSignature="j6nhraaZ0xy1VDpFgaACc4zZjLd06caSuhwot6kslVY7lWcmBKeh9mwjHdmVGA9UZMAtTrf5x/3O++bW2AmACA==" length="9517974" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.4</title>
       <pubDate>Mon, 30 Nov 2026 20:10:12 +0000</pubDate>
       <sparkle:version>1.4</sparkle:version>
